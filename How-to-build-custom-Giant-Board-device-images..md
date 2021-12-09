@@ -58,3 +58,18 @@ After selecting option 4, the automated script will download the kernel and begi
 ![](images/kernelconfig.png)
 
 In this menu you can enable and disable all of the Giant Board kernel features. Once you've made the changes that you would like, you can select exit and it will ask you if you want to write your changes to the .config file, select yes. From there the kernel should continue building and notifiy you when its complete.
+
+---
+title: "Modifying the rootfs"
+date: "2019-02-20"
+---
+
+To begin manually modifing the debian root file system, you first want to run the build menu command.
+
+```
+./build_menu.sh
+```
+
+![](images/customisrootfs.png)
+
+Selecting option 7 will open a live chroot prompt into the root filesystem. From here you can add, remove, and customize things however you see fit. Typing `exit` in the terminal will bring you back to your normal terminal.
