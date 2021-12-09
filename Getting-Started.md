@@ -1,8 +1,7 @@
- This documentation will walk you through the basic steps to get your Giant Board up and running.
-
+This documentation will walk you through the basic steps to get your Giant Board up and running.
+---
 Making a bootable microSD for the Giant Board
-
-* * *
+---
 
 In this guide we'll go over how to get your Giant Board up and running! The steps to get up and running are simple. For this guide you'll need a microSD that is at least 1GB in size and a program called BalenaEtcher. Using BalenaEtcher is one of the easiest ways to write device images to a microSD card. BalenaEtcher is supported on Linux, macOS, and Windows 10.
 
