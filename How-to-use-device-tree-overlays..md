@@ -139,3 +139,13 @@ Enable I2C0 on SDA and SCL pins
 To enable I2C0 we need to edit **`/boot/uboot/uEnv.txt`** to include the **`GB-I2C0.dtbo`** overlay. This will enable the SDA and SCL labeled pins. Your **uEnv.txt** should look something like the example image below. Once added, save and exit the editor, and reboot your Giant Board. Once rebooted you should see the new interface in **/dev/i2c0**. You can now use it via CircuitPython.
 
 ![](images/i2c0-1.png)
+
+---
+Enabling SPI on MISO, MOSI, and SCK pins
+---
+
+Enabling SPI can very a little depending on what you would like to achieve. For most cases enabling SPI with no CS pin set in the overlay will allow you to use it in CircuitPython. In that case you just want to enable SPI in the **uEnv.txt** using **GB-SPI0-SPIDEV-NO-CS.dtbo**. In the Adafruit CircuitPython examples some of the pins, like the CS(chip select), will need to be changed depending on the device you're using.
+
+![](images/spidev-no-cs.png)
+
+There are a few different options for using SPI Dev in Linux. You can enable the same **GB-SPI0-SPIDEV-NO-CS.dtbo** if you plan to toggle the CS pin using another method or if you want SPI Dev to have a CS pin, you can use **GB-SPI0-SPIDEV-CS-PWML1.dtbo**.
