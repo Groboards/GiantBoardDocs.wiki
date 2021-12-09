@@ -6,17 +6,17 @@ Making a bootable microSD for the Giant Board
 
 In this guide we'll go over how to get your Giant Board up and running! The steps to get up and running are simple. For this guide you'll need a microSD that is at least 1GB in size and a program called BalenaEtcher. Using BalenaEtcher is one of the easiest ways to write device images to a microSD card. BalenaEtcher is supported on Linux, macOS, and Windows 10.
 
-1\. Download Balena Etcher at this link [https://www.balena.io/etcher/](https://www.balena.io/etcher/).
+Download Balena Etcher at this link [https://www.balena.io/etcher/](https://www.balena.io/etcher/).
 
-2\. The next step will be to download an image that will be written to your microSD card. You can download a Giant Board device image from the link below. [ftp://45.33.18.55/](http://45.33.18.55/)
+The next step will be to download an image that will be written to your microSD card. You can download a Giant Board device image from the link below. [ftp://45.33.18.55/](http://45.33.18.55/)
 
-3\. Once you have the Balena Etcher installed and the device image downloaded, you may now open Balena Etcher and insert your microSD into your computers media slot, or a USB media reader/writer.
+Once you have the Balena Etcher installed and the device image downloaded, you may now open Balena Etcher and insert your microSD into your computers media slot, or a USB media reader/writer.
 
-4\. After you have Balena Etcher open you first want to click on the select images button.
+After you have Balena Etcher open you first want to click on the select images button.
 
 ![](images/selectimage.png)
 
-5\. You then want to navigate to your downloads or where ever you chose to save your image and select the disc image file or ZIP file. The image doesn't need to be extracted for it to be written.
+You then want to navigate to your downloads or where ever you chose to save your image and select the disc image file or ZIP file. The image doesn't need to be extracted for it to be written.
 
 ![](images/selectfille.png)
 
