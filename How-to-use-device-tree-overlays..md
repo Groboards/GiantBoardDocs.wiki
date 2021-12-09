@@ -160,3 +160,13 @@ Then you can add the line **GB-UART2-FLX4-AD2-AD3.dtbo** to one of the pre-exist
 
 ![](images/seconduart.png)
 
+---
+Enable ADC
+---
+
+To enable the ADC's we need to edit **`/boot/uboot/uEnv.txt`** to include the **`GB-ADC.dtbo`** overlay. . There is some very good documentation availble about using and testing the ADC below.  
+[https://www.linux4sam.org/bin/view/Linux4SAM/UsingSAMA5D2ADCDevice](https://www.linux4sam.org/bin/view/Linux4SAM/UsingSAMA5D2ADCDevice)
+
+Then you can add the line ****GB-ADC.dtbo**** to one of the pre-existing slots.
+
+![](images/adc.png)
