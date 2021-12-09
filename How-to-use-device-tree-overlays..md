@@ -149,3 +149,15 @@ Enabling SPI can very a little depending on what you would like to achieve. For 
 ![](images/spidev-no-cs.png)
 
 There are a few different options for using SPI Dev in Linux. You can enable the same **GB-SPI0-SPIDEV-NO-CS.dtbo** if you plan to toggle the CS pin using another method or if you want SPI Dev to have a CS pin, you can use **GB-SPI0-SPIDEV-CS-PWML1.dtbo**.
+
+---
+title: "Enable a second UART"
+date: "2019-05-28"
+---
+
+If you would like to use a UART that is not the main debug UART, the overlay **GB-UART2-FLX4-AD2-AD3.dtbo** will enable a second UART on pin AD2 and AD3. You can enable the second UART by editing the uEnv.txt
+
+Then you can add the line **GB-UART2-FLX4-AD2-AD3.dtbo** to one of the pre-existing slots.
+
+![](images/seconduart.png)
+
