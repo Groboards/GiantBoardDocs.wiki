@@ -131,3 +131,17 @@ sudo shutdown -h now
 Once the device is fully powered off, you can now insert the Giant Board into the TFT FeatherWing and re-power the device. You should see the login screen after a short while if everything is setup correctly. It should look something like this
 
 ![](images/IMG_20190221_180015730-665x1024.jpg)
+
+---
+Enabling I2C, SPI, UART, ADC, and PWM
+---
+
+In this section we go over enabling different interfaces for use in CircuitPython an Linux. By default all of the interfaces are disabled aside from the main debug UART on the RX and TX pins. This allows all of the pins to be used as GPIO when the peripherals aren't needed. The Giant Board comes with many device tree overlays pre-installed making it easy to enable one or many new devices. You can edit the file in `**/boot/uboot/uEnv.txt**` either on your computer or with the Giant Board booted. There are some common overlays already added but commented out for your convenience.
+
+---
+Enable I2C0 on SDA and SCL pins
+---
+
+To enable I2C0 we need to edit **`/boot/uboot/uEnv.txt`** to include the **`GB-I2C0.dtbo`** overlay. This will enable the SDA and SCL labeled pins. Your **uEnv.txt** should look something like the example image below. Once added, save and exit the editor, and reboot your Giant Board. Once rebooted you should see the new interface in **/dev/i2c0**. You can now use it via CircuitPython.
+
+![](images/i2c0-1.png)
