@@ -1,6 +1,5 @@
 ---
-title: "Getting Started"
-date: "2019-01-02"
+Getting Started
 ---
 
   
