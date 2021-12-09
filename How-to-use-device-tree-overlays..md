@@ -1,10 +1,8 @@
-These guides go over how to use overlays with FeatherWings and enable other interfaces on the Giant Board. This will allow you to use the Linux drivers for the devices. These guides also cover enabling SPI, I2C, I2S, UART and more using the included overlays.
+These guides go over how to use overlays with FeatherWings and enable other interfaces on the Giant Board. This makes it easy to enable and disable hardware being used with Linux drivers instead of CircuitPython. These guides also cover enabling SPI, I2C, I2S, UART and more using the included overlays. 
 
 ---
 Using the Ethernet FeatherWing on the Giant Board
 ---
-
-The Giant Board uses u-boot overlays to load the device configurations at boot. This makes it easy to enable and disable hardware being used with Linux drivers instead of CircuitPython.
 
 The easiest way to change the overlay options its to edit the uEnv.txt text file using this command
 
@@ -115,3 +113,22 @@ ping -c 4 8.8.8.8
 You should see a response back if everything is setup properly.
 
 If you are experiencing random shutdowns when enabling or connecting to WiFi, you may need to connect a battery to the Giant Board. The Giant Board and the WiFi FeatherWing operate very close to the 450mA limit set while being powered over USB. Connecting a battery eliminates this issue and increases the limit.
+
+---
+title: "Using the TFT FeatherWing on the Giant Board"
+date: "2019-02-20"
+---
+
+You then want to uncomment the line containing **GB-24LCD-FEATHERWING.dtbo** like the image below.
+
+![](images/enabletft.png)
+
+After that you can exit and save using **ctrl + x** and hit **Y** to accept to write the file and power off your device using the command
+
+```
+sudo shutdown -h now 
+```
+
+Once the device is fully powered off, you can now insert the Giant Board into the TFT FeatherWing and re-power the device. You should see the login screen after a short while if everything is setup correctly. It should look something like this
+
+![](images/IMG_20190221_180015730-665x1024.jpg)
