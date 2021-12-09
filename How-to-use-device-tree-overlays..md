@@ -1,4 +1,4 @@
-These guides go over how to use overlays with FeatherWings and enable other interfaces on the Giant Board. This makes it easy to enable and disable hardware being used with Linux drivers instead of CircuitPython. These guides also cover enabling SPI, I2C, I2S, UART and more using the included overlays. 
+These guides go over how to use overlays with FeatherWings and enable other interfaces on the Giant Board. This makes it easy to enable and disable hardware being used with Linux drivers. These guides also cover enabling SPI, I2C, I2S, UART and more using the included overlays. 
 
 ---
 Using the Ethernet FeatherWing on the Giant Board
