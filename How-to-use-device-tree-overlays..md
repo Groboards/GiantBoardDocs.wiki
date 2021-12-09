@@ -141,7 +141,7 @@ To enable I2C0 we need to edit **`/boot/uboot/uEnv.txt`** to include the **`GB-I
 ![](images/i2c0-1.png)
 
 ---
-Enabling SPI on MISO, MOSI, and SCK pins
+Enable SPI on MISO, MOSI, and SCK pins
 ---
 
 Enabling SPI can very a little depending on what you would like to achieve. For most cases enabling SPI with no CS pin set in the overlay will allow you to use it in CircuitPython. In that case you just want to enable SPI in the **uEnv.txt** using **GB-SPI0-SPIDEV-NO-CS.dtbo**. In the Adafruit CircuitPython examples some of the pins, like the CS(chip select), will need to be changed depending on the device you're using.
