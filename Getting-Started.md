@@ -28,4 +28,4 @@ In this guide we'll go over how to get your Giant Board up and running! The step
 
 ![](images/clickflash.png)
 
-You did it! Now you can remove the drive from your computer and put your newly flashed microSD into your Giant Board, and continue on to using it!
+You can now remove the drive from your computer and put your newly flashed microSD into your Giant Board, and continue on to using it!
