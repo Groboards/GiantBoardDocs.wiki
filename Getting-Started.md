@@ -20,11 +20,11 @@ You then want to navigate to your downloads or where ever you chose to save your
 
 ![](images/selectfille.png)
 
-6\. In the next step, pay close attention. You will now need to select which drive to write your new image too. Please double check that you have a green check next to the correct drive! Once you've done that, you can click continue and move onto the next step.
+In the next step, pay close attention. You will now need to select which drive to write your new image too. Please double check that you have a green check next to the correct drive! Once you've done that, you can click continue and move onto the next step.
 
 ![](images/selectdrive.png)
 
-7\. We're now ready to flash your new device image to you drive! Check over the names of the image and drive to make sure they are still the same as the ones you selected. Once you're sure, hit the flash button and wait for the process to complete. Balena Etcher will first write the image to the drive and then verify it afterwards. This may take several minutes to complete.
+We're now ready to flash your new device image to you drive! Check over the names of the image and drive to make sure they are still the same as the ones you selected. Once you're sure, hit the flash button and wait for the process to complete. Balena Etcher will first write the image to the drive and then verify it afterwards. This may take several minutes to complete.
 
 ![](images/clickflash.png)
 
