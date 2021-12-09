@@ -115,8 +115,7 @@ You should see a response back if everything is setup properly.
 If you are experiencing random shutdowns when enabling or connecting to WiFi, you may need to connect a battery to the Giant Board. The Giant Board and the WiFi FeatherWing operate very close to the 450mA limit set while being powered over USB. Connecting a battery eliminates this issue and increases the limit.
 
 ---
-title: "Using the TFT FeatherWing on the Giant Board"
-date: "2019-02-20"
+Using the TFT FeatherWing on the Giant Board
 ---
 
 You then want to uncomment the line containing **GB-24LCD-FEATHERWING.dtbo** like the image below.
