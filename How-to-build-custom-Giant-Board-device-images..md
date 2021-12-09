@@ -1,27 +1,6 @@
 This collection of guides goes over the basics of building custom device images for the Giant Board
 
 ---
-Customizing the kernel
----
-
-To customize the Giant Board kernel you first want to run the build menu command
-
-```
-./build_menu.sh
-```
-
-On the first build of the kernel select option 4 to download and prepare the kernel.
-
-![](images/customizekernel.png)
-
-After selecting option 4, the automated script will download the kernel and begin patching some various items needed by the Giant Board. Once that is complete you will be presented with the kernel config menu and should look something like the image below.
-
-![](images/kernelconfig.png)
-
-In this menu you can enable and disable all of the Giant Board kernel features. Once you've made the changes that you would like, you can select exit and it will ask you if you want to write your changes to the .config file, select yes. From there the kernel should continue building and notifiy you when its complete.
-
-
----
 Downloading tools and setup
 ---
 
@@ -58,3 +37,24 @@ When the build menu opens you will be presented with 9 options for building vari
 To get started on building these, we first need to run command number 1, its called **Setup Build Enviroment**. This will download, install, and setup all the tools and directories needed for building the different parts of the OS.  
   
 Once that has completed, you should be all set to build any single part of the OS. We also have other guides on editing the kernel, rootfs, overlays and more information on the home docs page. Keep in mind that you must build each part to have a fully working image.
+
+
+---
+Customizing the kernel
+---
+
+To customize the Giant Board kernel you first want to run the build menu command
+
+```
+./build_menu.sh
+```
+
+On the first build of the kernel select option 4 to download and prepare the kernel.
+
+![](images/customizekernel.png)
+
+After selecting option 4, the automated script will download the kernel and begin patching some various items needed by the Giant Board. Once that is complete you will be presented with the kernel config menu and should look something like the image below.
+
+![](images/kernelconfig.png)
+
+In this menu you can enable and disable all of the Giant Board kernel features. Once you've made the changes that you would like, you can select exit and it will ask you if you want to write your changes to the .config file, select yes. From there the kernel should continue building and notifiy you when its complete.
