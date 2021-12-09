@@ -1,8 +1,7 @@
 This collection of guides goes over the basics of building custom device images for the Giant Board
 
 ---
-title: "Customizing the kernel"
-date: "2019-02-20"
+Customizing the kernel
 ---
 
 To customize the Giant Board kernel you first want to run the build menu command
