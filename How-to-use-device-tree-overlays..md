@@ -51,3 +51,67 @@ ping -c 4 8.8.8.8
 If everything is setup correctly you should be receiving responses back from the google servers.
 
 That's it! You should now be all setup and online using the adafruit Ethernet FeatherWing!
+
+---
+Using the WiFi FeatherWing on the Giant Board
+---
+
+You'll then want to add the line **/overlays/GB-WIFI-FEATHERWING.dtbo** to the first **dtboverlay** variable. Which should look like the image below.
+
+![](images/wififeatherwing.png)
+
+After completing the steps above, we can now go over how to connect to a WiFi network using connman, which is pre-installed.
+
+Once the reboot is complete, proceed to login and then type the command:
+
+```
+sudo connmanctl
+```
+
+You should see a connman command prompt and then you can type the following commands:
+
+```
+enable wifi
+```
+
+then wait for the response`**"Enabled wifi"**`
+
+```
+scan wifi
+```
+
+you should see the response`**"Scan completed for wif**i"` when the scan has completed.
+
+In the next step you'll want to type:
+
+```
+services
+```
+
+There should be a list of nearby WiFi connections displayed after. You then want to copy the **wifi\_\*\_managed\_psk** of the network you want to connect to.
+
+In the next step we want to enable the connection agent by typing the command:
+
+```
+agent on
+```
+
+Which should follow up with the response `**"Agent registered**`**"**
+
+From here we can connect to the WiFi connection you copied earlier:
+
+```
+connect wifi_*_managed_psk
+```
+
+If everything connected properly, you should see the response **"**`**Connected**` **wifi\_\*\_managed\_psk"**. After you see this message, you should be connected to WiFi and it should connect automatically at reboot. We can now type **"quit"** in the command prompt to return to the normal terminal.
+
+To verify if you are connected to the internet you can type:
+
+```
+ping -c 4 8.8.8.8
+```
+
+You should see a response back if everything is setup properly.
+
+If you are experiencing random shutdowns when enabling or connecting to WiFi, you may need to connect a battery to the Giant Board. The Giant Board and the WiFi FeatherWing operate very close to the 450mA limit set while being powered over USB. Connecting a battery eliminates this issue and increases the limit.
