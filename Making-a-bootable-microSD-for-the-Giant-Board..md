@@ -3,9 +3,12 @@ In this guide we'll go over how to get your Giant Board up and running! The step
 
 1\. Download Balena Etcher at this link [https://www.balena.io/etcher/](https://www.balena.io/etcher/).
 
+
 2\. The next step will be to download an image that will be written to your microSD card. You can download a Giant Board device image from the link below. [ftp://45.33.18.55/](http://45.33.18.55/)
 
+
 3\. Once you have the Balena Etcher installed and the device image downloaded, you may now open Balena Etcher and insert your microSD into your computers media slot, or a USB media reader/writer.
+
 
 4\. After you have Balena Etcher open you first want to click on the select images button.
 
