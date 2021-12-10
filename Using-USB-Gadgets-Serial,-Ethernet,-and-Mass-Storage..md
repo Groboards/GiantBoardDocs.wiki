@@ -1,7 +1,3 @@
----
-Using USB Gadget services
----
-
 This section of the documentation covers how to enable and disable the USB Gadget services that are included with the Giant Board. The Giant Board comes with 3 different combinations of USB gadgets out of the box. Out of the box the Giant Board has USB serial gadget, USB ethernet gadget, and USB mass storge enabled.
 
 If you want to enable a different serivce, please disable the default service first by entering the command below into the terminal of your Giant Board. After changing any of the services, its recommended to reboot to properly enable all services.
